@@ -2,6 +2,7 @@
 <img width="1173" height="535" alt="image" src="https://github.com/user-attachments/assets/8488bcdb-2b9a-4783-988b-fef19cfc3af8" />
 
 Из Git Bash выполняем команду ./influxd
+
 <img width="579" height="376" alt="image" src="https://github.com/user-attachments/assets/916af2d1-35e6-43b1-8651-3a10e5308ac9" />
 
 Заходим на http://localhost:8086/
