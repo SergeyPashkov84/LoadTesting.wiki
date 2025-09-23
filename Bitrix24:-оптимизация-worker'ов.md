@@ -2,9 +2,9 @@
 
 Файл /etc/php/8.2/fpm/pool.d/www.conf
 
-Значения было:
 ***
 
+Значения было:
 
 _pm.max_children = 1000_
 
@@ -15,7 +15,6 @@ _pm.min_spare_servers = 50_
 _pm.max_spare_servers = 200_
 
 ***
-
 Значения стало:
 
 _pm.max_children = 600_
