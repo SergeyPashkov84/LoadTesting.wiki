@@ -4,14 +4,20 @@
 
 Значения было:
 _pm.max_children = 1000_
+
 _pm.start_servers = 50_
+
 _pm.min_spare_servers = 50_
+
 _pm.max_spare_servers = 200_
 
 Значения стало:
 _pm.max_children = 600_
+
 _pm.start_servers = 100_
+
 _pm.min_spare_servers = 100_
+
 _pm.max_spare_servers = 300_
 
 Максимальное значение потоков мы урезали чтобы снизить нагрузку на CRM
